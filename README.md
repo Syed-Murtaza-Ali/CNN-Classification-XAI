@@ -6,7 +6,7 @@ faithfulness (insertion/deletion/confidence-drop), localization against the
 trimap masks (IoU/Dice/Pointing Game), stability under small perturbations,
 and a model-randomization sanity check.
 
-See the project blueprint (methodology writeup) for the full reasoning
+See the [project report](XAI_Project_Report.pdf) for the full reasoning
 behind each design decision referenced below.
 
 ## Project structure
@@ -71,7 +71,7 @@ All four scripts accept `--data-root` (default `./data_files`) and
 `--out-dir` / `--fig-dir` for output locations. **Do not** pass `--data-root
 ./data`— it collides with the `data/` Python package in this repo.
 
-## Key methodological choices (see Report for full justification)
+## Key methodological choices (see [project report](XAI_Project_Report.pdf) for full justification)
 
 - **Target layer**: `model.layer4[-1]` for all three CAM methods — identical
   across methods so differences reflect the *method*, not *where it looks*.
