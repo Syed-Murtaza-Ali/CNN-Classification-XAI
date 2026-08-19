@@ -71,7 +71,7 @@ All four scripts accept `--data-root` (default `./data_files`) and
 `--out-dir` / `--fig-dir` for output locations. **Do not** pass `--data-root
 ./data`— it collides with the `data/` Python package in this repo.
 
-## Key methodological choices (see blueprint for full justification)
+## Key methodological choices (see Report for full justification)
 
 - **Target layer**: `model.layer4[-1]` for all three CAM methods — identical
   across methods so differences reflect the *method*, not *where it looks*.
