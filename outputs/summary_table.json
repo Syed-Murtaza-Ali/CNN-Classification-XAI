@@ -1,0 +1,55 @@
+{
+  "exclusions": {
+    "subset_size": 300,
+    "misclassified_excluded": 36,
+    "degenerate_heatmap_excluded": 80,
+    "note": "misclassified and degenerate-heatmap exclusions are shared across all three methods (same subset for every method); n_excluded_nan_or_none per method below is on top of that and is metric-specific."
+  },
+  "methods": {
+    "GradCAM": {
+      "n": 184,
+      "insertion_auc": 0.761765848793548,
+      "deletion_auc": 0.12527714383803465,
+      "confidence_drop": 0.6822524903855873,
+      "iou": 0.41473231424166296,
+      "dice": 0.5779248673046363,
+      "pointing_game_acc": 0.9891304347826086,
+      "stability_rank_corr": 0.9996810263658515,
+      "stability_ssim": 0.9986030987630242,
+      "n_excluded_nan_or_none": {
+        "stability_rank_corr": 1,
+        "stability_ssim": 1
+      }
+    },
+    "GradCAM++": {
+      "n": 184,
+      "insertion_auc": 0.7563722479950685,
+      "deletion_auc": 0.12529985196446206,
+      "confidence_drop": 0.6787210322154746,
+      "iou": 0.42282426402251555,
+      "dice": 0.5860040907951148,
+      "pointing_game_acc": 0.9945652173913043,
+      "stability_rank_corr": 0.9998163405188317,
+      "stability_ssim": 0.9993969640441118,
+      "n_excluded_nan_or_none": {
+        "stability_rank_corr": 1,
+        "stability_ssim": 1
+      }
+    },
+    "ScoreCAM": {
+      "n": 184,
+      "insertion_auc": 0.7614199449647164,
+      "deletion_auc": 0.1357435755694615,
+      "confidence_drop": 0.6532370888611616,
+      "iou": 0.40004286614810136,
+      "dice": 0.5622729987951913,
+      "pointing_game_acc": 0.9891304347826086,
+      "stability_rank_corr": 0.9962735021214788,
+      "stability_ssim": 0.9784818366994458,
+      "n_excluded_nan_or_none": {
+        "stability_rank_corr": 3,
+        "stability_ssim": 1
+      }
+    }
+  }
+}
